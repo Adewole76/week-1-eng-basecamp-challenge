@@ -67,11 +67,7 @@ nav ul li{
 .hidden{
     display: none;
 }
-@keyframe open {
-    100%{
-        transform: translateX(250px);
-    }
-}
+
 @media(max-width: 736px){
     nav ul{
         display: none;
