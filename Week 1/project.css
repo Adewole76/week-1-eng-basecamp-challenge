@@ -1,0 +1,52 @@
+body{
+    background: linear-gradient(110deg, black 90%, green 10%);
+    min-height: 100vh;
+    margin-top: 7rem;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.close-btn{
+    width: 50px;
+    margin-left: 0.5em;
+}
+.project-showcase{
+   display: grid;
+   grid-template-columns: 0.5fr 0.5fr;
+   row-gap: 4em;
+   column-gap: 3rem;
+   padding: 5rem;
+}
+.project-card{
+    background-color: white;
+    text-align: center;
+    padding: 2em;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.project-card:hover{
+    transform: translateY(-3px);
+    box-shadow: 5px 5px 10px 2px rgb(187, 245, 13);
+}
+.project-image{
+    width: 100%;
+    object-fit: cover;
+}
+.project-name{
+ font-family: "Luckiest Guy", cursive;
+}
+.project-description{
+    max-width: 60%;
+    text-align: center;            
+    margin: 0 auto;      
+    text-align: center;
+    font-family:  cursive;
+}
+.btn{
+    background-color: black;
+    padding: 1em 2em;
+    border: 1px solid black;
+    color: white;
+    border-radius: 5px
+}

@@ -1,0 +1,46 @@
+body{
+    position: relative;
+    height: 100vh;
+}
+.sidebar-ul{
+    list-style-type: none;
+    padding: 0;
+}
+.sidebar-ul li{
+    padding: 2em 1em;
+    font-family: "Rubik Storm", system-ui;
+}
+.sidebar{
+    /* Initial state: Hidden off-screen */
+    position: fixed;
+    top: 0;
+   right: 0;
+    width: 250px; /* Adjust width as needed */
+    height: 100%;
+    background-color: rgb(187, 245, 13);
+    color: white;
+    transform: translateX(100%); /* Moves the sidebar its full width to the left */
+    transition: transform 0.3s ease; /* Smooth transition over 0.3 seconds */
+    z-index: 100;
+  }
+  
+  .sidebar.active {
+    /* Final state: Visible on-screen */
+    transform: translateX(0); /* Brings the sidebar back to its original position */
+  }
+  
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    transition: background-color 0.15s;
+}
+.hidden{
+    display: none;
+}

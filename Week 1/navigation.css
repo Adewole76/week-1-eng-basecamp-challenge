@@ -1,0 +1,85 @@
+a{
+    text-decoration: none;
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 1rem;
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+.hamburger-menu{
+    position: absolute;
+    width: 50px;
+    right: 1em;
+    display: none;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding-top: 0.6em;
+}
+nav ul li{
+    display: inline-block;
+    padding: 0 2em;
+    color: white;
+    font-family: "Rubik Storm", system-ui;
+    cursor: pointer;
+    -webkit-text-stroke: 0.15px rgb(187, 245, 13) ; /* Width and color of the stroke */
+  color: white;  
+}
+.logo{
+    margin: 0;
+    color: white;
+    font-family: "Rubik Storm", system-ui;
+}
+.res-btn{
+    padding: 1em 2.5em;
+}
+.res-btn{
+    background-color: black;
+    padding: 1.5em 2em;
+    color: rgb(187, 245, 13);
+    font-weight: bold;
+    border: 5px solid white;
+    border-radius: 30px;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.res-btn:hover{
+    transform: translateY(-2px);
+    box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+}
+.res-btn:active{
+    transform: translateY(3px);
+}
+.overlay{
+    display: absolute;
+    top: 0;
+    left: 0; 
+    right: 0;
+    bottom: 0;
+}
+.hidden{
+    display: none;
+}
+@keyframe open {
+    100%{
+        transform: translateX(250px);
+    }
+}
+@media(max-width: 736px){
+    nav ul{
+        display: none;
+    }
+    .res-btn{
+        display: none;
+    }
+    .hamburger-menu{
+        display: block;
+    }
+}

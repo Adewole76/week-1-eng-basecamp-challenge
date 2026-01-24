@@ -1,0 +1,174 @@
+body{
+    background: linear-gradient(105deg, black 90%, rgb(187, 245, 13) 40%);
+    min-height: 100vh;
+    margin: 8rem;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+.close-btn{
+    width: 50px;
+    margin-left: 0.5em;
+}
+.service-heading{
+    color: white;
+    font-family: "Luckiest Guy", cursive;
+    font-size: 3rem;
+}
+.services-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 1.2em;
+}
+.service .service-description{
+    font-family: "Caveat", cursive;
+    font-size: 1.5rem;
+}
+.service{
+     background-color: rgb(180, 245, 13);
+     padding: 1rem;
+     border: 10px solid white;
+     border-bottom-right-radius: 40px;
+     border-top-left-radius: 40px;
+     transition: scale 0.24s;
+     
+}
+.service:hover{
+    scale: 1.12;
+}
+.main-contact-section ul{
+    list-style-type: none;
+    padding: 0;
+}
+.main-contact-section ul li{
+font-family: "Luckiest Guy", cursive;
+margin: 1em 0;
+}
+
+.service h2{
+    font-family: "Rubik Storm", system-ui;
+}
+.tools-section{
+    display: flex;
+    justify-content: center;
+    column-gap: 2em;
+    flex-wrap: wrap;
+    row-gap: 1em;
+}
+.skill-image{
+    width: 100px;
+    background-color: rgb(180, 245, 13);
+    border-radius: 50px;
+    padding: 4em 2em;
+    transition: scale 0.4s;
+}
+.skill-image:hover{
+  scale: 1.2;
+}
+
+.tools-heading{
+    font-size: 2em;
+    color: white;
+    font-family: "Luckiest Guy", cursive;
+    text-align: center;
+    margin-top: 6rem;
+}
+.contacts-section{
+    display: flex;
+    margin-top: 2em;
+    color: white;
+    padding: 1em 5rem;
+}
+.subtitle{
+    font-family: "Rubik Storm", system-ui;
+}
+.contact-text{
+    font-family: "Caveat", cursive;
+    font-size: 1rem;
+}
+.contact-form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1em;
+    row-gap: 3em;
+}
+.contact-text{
+    max-width: 50%;
+}
+.contact-form input{
+    padding: 1em 5rem 1em 1em;
+}
+.textarea{
+    padding: 1em;
+}
+@media (max-width: 1260px){
+    body{
+        margin: 10rem 6rem;
+    }
+    .service-description{
+        font-size: 1rem;
+    }
+    .contacts-section{
+        padding: 1em 3rem;
+    }
+}
+@media(max-width: 1101px){
+    body{
+        margin: 10rem 4rem;
+    }
+    .service-description{
+        font-size: 0.1rem;
+    }
+}
+@media(max-width: 1063px){
+    body{
+        margin: 10rem 2rem;
+    }
+   
+}
+@media(max-width: 1000px){
+    .service-description{
+        font-size: 0.05rem;
+    }
+    .contacts-section{
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+@media(max-width: 930px){
+    .service{
+        padding: 0.5em;
+    }
+    .services-section{
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: 2rem;
+       }
+       .service:hover{
+        scale: none;
+       }
+}
+@media(max-width: 860px){
+    .contacts-section{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .main-contact-section article{
+        text-align: center;
+    }
+    .contact-text{
+        max-width: 50%;
+        margin: auto;
+        text-align: center;
+    }
+    .contact-form{
+        display: grid;
+        place-items: center;
+    }
+}
+@media(max-width: 540px){
+    .contact-form{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
