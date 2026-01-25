@@ -7,8 +7,9 @@ body{
     position: relative;
 }
 .close-btn{
-    width: 50px;
+    width: 40px;
     margin-left: 0.5em;
+    margin-top: 1em;
 }
 .project-showcase{
    display: grid;
@@ -50,4 +51,15 @@ body{
     border: 1px solid black;
     color: white;
     border-radius: 5px
+}
+@media(max-width: 1108px){
+    .project-showcase{
+        padding: 1em;
+    }
+}
+@media(max-width: 1024px){
+    .project-showcase{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
 }

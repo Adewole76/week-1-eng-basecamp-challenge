@@ -14,3 +14,7 @@ sideBarOff.addEventListener('click', function(){
 sideBar.classList.remove('active');
 overLay.classList.add('hidden')
 })
+overLay.addEventListener('click', function(){
+    sideBar.classList.remove('active');
+overLay.classList.add('hidden')
+})

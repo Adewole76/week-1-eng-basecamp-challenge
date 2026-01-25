@@ -7,8 +7,9 @@ body{
     position: relative;
 }
 .close-btn{
-    width: 50px;
+    width: 40px;
     margin-left: 0.5em;
+    margin-top: 1em;
 }
 .service-heading{
     color: white;
